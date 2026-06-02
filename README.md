@@ -1,0 +1,1 @@
+Code for my PhD thesis on Curvature-Aware Force Shading for Virtual Surfaces and the larger SBRM (Shape Based Remote Manipulation) Project
